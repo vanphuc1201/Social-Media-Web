@@ -1,0 +1,44 @@
+# Node.js
+node_modules/
+
+# Build output
+client/build/
+server/build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# React
+client/.env.local
+client/.env.development.local
+client/.env.test.local
+client/.env.production.local
+
+# Sequelize
+server/.env
+
+# Other
+*.sqlite
+*.db
+
+# Ignore package-lock and yarn.lock if not needed
+package-lock.json
+yarn.lock
