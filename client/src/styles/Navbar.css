@@ -1,0 +1,58 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black; /* optional */
+  border-right: 1px solid #1d1c1c;
+  z-index: 1000;
+}
+
+.navbar-links {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logout {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-logo {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.button {
+  width: 70px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.button svg {
+  font-size: 30px; /* or larger */
+  color: rgb(220, 219, 219);
+}
+
+.button:hover {
+  width: 70px;
+  background-color: rgb(39, 39, 39);
+}

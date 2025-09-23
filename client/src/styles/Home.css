@@ -1,0 +1,124 @@
+.App {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-top-left-radius: 2rem;
+}
+
+.user-info {
+    color: rgb(249, 249, 249);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 77px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid #3f3f3f;
+    background-color: rgb(32, 32, 32);
+    width: 45vw;
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    margin-top: 60px;
+    gap: 10px;
+}
+
+.post {
+    width: 45vw;
+    background-color: rgb(32, 32, 32);
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    border-bottom: 1px solid #3f3f3f;
+    border-left: 1px solid #3f3f3f;
+    border-right: 1px solid #3f3f3f;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.post a {
+    color: white;
+    text-decoration: none;
+}
+
+.post a:hover {
+    text-decoration: underline;
+}
+
+.post-header {
+    display: flex;
+    alignItems: center;
+    gap: 12px
+}
+
+.post-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-header .title {
+    margin-bottom: 6px;
+}
+
+.post-header .username {
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.body {
+    padding-left: 52px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    /* side by side */
+    justify-content: flex-start;
+    /* align to the left */
+    align-items: center;
+    /* vertical centering */
+    gap: 1px;
+    /* space between icon & number */
+    margin-left: 52px;
+    margin-top: 10px;
+}
+
+.likeBttn {
+    /* default color */
+    transition: color 0.2s ease;
+    /* smooth effect */
+    cursor: pointer;
+}
+
+.unlikeBttn {
+    color: rgb(61, 126, 212);
+    /* after clicked */
+    transition: color 0.2s ease;
+    cursor: pointer;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    color: gray;
+}
+
+.buttons:hover {
+    background-color: rgb(61, 61, 61);
+    border-radius: 50%;
+}
+
+.buttons svg {
+    font-size: 20px;
+}
+
+.likeCount {
+    font-size: 14px;
+    color: gray;
+    margin-right: 20px;
+}

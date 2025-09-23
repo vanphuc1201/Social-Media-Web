@@ -32,7 +32,11 @@ client/.env.development.local
 client/.env.test.local
 client/.env.production.local
 
-# Sequelize
+# Sequgit add client
+git commit -m "Track client folder and files"
+git push origin mastergit add client
+git commit -m "Track client folder and files"
+git push origin masterelize
 server/.env
 
 # Other
