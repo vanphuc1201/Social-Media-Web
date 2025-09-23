@@ -20,4 +20,17 @@ router.post("/like", validateToken, async (req, res) => {
     }
 })
 
+router.post("/", validateToken, async (req, res) => {
+    const {PostId} = req.body;
+    const UserId = req.user.id;
+
+    const found = await Like.findOne({where : {PostId: PostId, UserId: UserId}})
+
+    if(!found) {
+        res.json({like: false})
+    } else {
+        res.json({like: true})
+    }
+})
+
 module.exports = router;

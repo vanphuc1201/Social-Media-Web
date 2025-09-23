@@ -1,0 +1,110 @@
+.createPostPage {
+  position: fixed;         /* stay on top of everything */
+  top: 0;
+  left: 0;
+  width: 100vw;            /* full width */
+  height: 100vh;           /* full height */
+  display: flex;
+  justify-content: center;  /* center horizontally */
+  align-items: center;      /* center vertically */
+  z-index: 998;           /* make sure it’s above other content */
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.formContainer {
+  background-color: rgb(32, 32, 32);
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;           /* adjust as needed */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: white;
+  font-family: Poppins, Helvetica, sans-serif;
+  border: solid 1px #3f3f3f;
+}
+
+.crp-head {
+  display: flex;
+  justify-content: space-between; /* push avatar+username left, close icon right */
+  align-items: center;             /* vertically center items */
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.crp-head svg:hover {
+  color: #3f3f3f;
+}
+
+.crp-user {
+  display: flex;
+  align-items: center; /* avatar and username aligned vertically */
+  gap: 10px;           /* space between avatar and username */
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+  padding: 20px;
+  background-color: #2c2c2c; /* form background */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.formContainer label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.formContainer input,
+.formContainer textarea,
+.formContainer select,
+.formContainer [id="inputCreatePost"] {
+  background-color: #3f3f3f;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.2s;
+}
+
+.formContainer input:focus,
+.formContainer textarea:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 5px #1e90ff;
+}
+
+.formContainer button {
+  background-color: #1e90ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+  z-index: 999;
+}
+
+.formContainer button:hover {
+  background-color: #0d6efd;
+  transform: scale(1.02);
+}
+
+.form-error {
+    color: #ff4d4d;
+    background-color: #3f3f3f;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+}

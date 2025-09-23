@@ -3,3 +3,28 @@
 
 html, body { height: 100%; }
 
+/* For Webkit browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+  width: 12px;              /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #2c2c2c;      /* Track background */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #555;   /* Scrollbar handle color */
+  border-radius: 6px;
+  border: 3px solid #2c2c2c; /* Creates padding around thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #777;   /* Handle hover color */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;           /* thin or auto */
+  scrollbar-color: #555 #2c2c2c;  /* thumb track */
+}

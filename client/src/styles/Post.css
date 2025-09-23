@@ -1,0 +1,78 @@
+.return-button {
+    display: flex;
+    height: 60px;
+    align-items: center;
+    justify-content: flex-start;
+    width: 45vw;
+}
+
+.r-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-left: 0;
+}
+
+.r-button svg {
+  font-size: 30px; /* or larger */
+  color: rgb(220, 219, 219);
+}
+
+.r-button svg:hover {
+  font-size: 30px; /* or larger */
+  color: rgb(39, 39, 39);
+}
+
+.post-header-info {
+    flex: 1;
+}
+
+.user-info-for-a-post {
+    color: rgb(249, 249, 249);
+    font-family: Poppins, Helvetica, sans-serif;
+    height: 77px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid #3f3f3f;
+    background-color: rgb(32, 32, 32);
+    width: 45vw;
+    border-top-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    gap: 10px;
+}
+
+.post-header-info input {
+    background-color: rgb(32, 32, 32);
+    /* dark background */
+    color: white;
+    /* text color */
+    border: 1px solid #555;
+    /* subtle border */
+    border-radius: 8px;
+    /* rounded corners */
+    padding: 8px 12px;
+    /* spacing inside input */
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.2s;
+    margin-top: 8px;
+}
+
+.post-header-info input::placeholder {
+    color: #888;
+    /* placeholder color */
+}
+
+.post-header-info input:focus {
+    border-color: #1e90ff;
+    /* blue border on focus */
+    box-shadow: 0 0 5px #1e90ff;
+    /* subtle glow */
+}

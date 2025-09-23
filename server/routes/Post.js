@@ -21,7 +21,12 @@ router.get("/", validateToken, async (req, res) => {
 
 router.get("/byId/:id", async (req, res) => {
     const id = req.params.id;
-    const post = await Post.findByPk(id);
+    const post = await Post.findByPk(id, {
+        include: [
+            { model: Like },     // include likes
+            { model: Comment }   // include comments
+        ]
+    });
     res.json(post);
 })
 
@@ -31,7 +36,7 @@ router.get("/prf/:id", async (req, res) => {
         where: {
             UserId: id
         },
-        include: [Like],
+        include: [Like, Comment]
     });
 
     res.json(listOfPost);

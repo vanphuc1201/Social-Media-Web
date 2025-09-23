@@ -21,6 +21,10 @@ function App() {
     status: false,
   });
 
+  const [showCreatePost, setShowCreatePost] = useState(false);
+  const openCreatePost = () => setShowCreatePost(true);
+  const closeCreatePost = () => setShowCreatePost(false);
+
   useEffect(() => {
     axios.get("http://localhost:3001/auth/auth", {
       headers: { accessToken: localStorage.getItem("accessToken") }
@@ -46,7 +50,14 @@ function App() {
     <AuthContext.Provider value={{ authState, setAuthState }}>
       <Router>
         {/* Navbar is always visible */}
-        <Navbar logout={logout} />
+        <Navbar logout={logout} openCreatePost={openCreatePost} />
+
+        {/* CreatePost appear when call*/}
+        {showCreatePost && (
+          <div className="createPostPage">
+            <CreatePost closeModal={closeCreatePost} />
+          </div>
+        )}
 
         {/* Main content */}
         <div className="main-content">

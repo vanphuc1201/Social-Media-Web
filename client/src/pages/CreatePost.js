@@ -1,13 +1,14 @@
-import "../styles/CreatePostPage.css";
+import "../styles/CreatePost.css";
 import React, { useContext } from "react";
 import { Form, Field, Formik, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../helpers/AuthContext";
+import CloseIcon from '@mui/icons-material/Close';
 
 
-function CreatePost() {
+function CreatePost({ closeModal }) {
     const navigate = useNavigate();
     const { authState } = useContext(AuthContext);
 
@@ -30,7 +31,7 @@ function CreatePost() {
                 },
             })
             .then(() => {
-                navigate("/Home");
+                closeModal();
             });
     };
 
@@ -48,6 +49,17 @@ function CreatePost() {
                 validationSchema={validationSchema}
             >
                 <Form className="formContainer">
+                    <div className="crp-head">
+                        <div className="crp-user">
+                            <img
+                                src={`https://ui-avatars.com/api/?name=${encodeURIComponent(authState.username)}`}
+                                alt="avatar"
+                                style={{ width: "40px", height: "40px", borderRadius: "50%", objectFit: "cover" }}
+                            />
+                            <div>{authState.username}</div>
+                        </div>
+                        <CloseIcon onClick={closeModal} style={{ cursor: "pointer" }} />
+                    </div>
                     <label htmlFor="title">Title:</label>
                     <ErrorMessage name="title" component="span" />
                     <Field

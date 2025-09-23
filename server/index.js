@@ -20,7 +20,7 @@ app.use("/auth", userRouter);
 const likeRouter = require("./routes/Like");
 app.use("/like", likeRouter);
 
-db.sequelize.sync().then(() => {
+db.sequelize.sync({ alter: true }).then(() => {
         app.listen(3001, () => {
         console.log("server running on port 3001");
     });

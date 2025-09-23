@@ -10,7 +10,7 @@
 
 .user-info {
     color: rgb(249, 249, 249);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Poppins, Helvetica, sans-serif;
     height: 77px;
     display: flex;
     align-items: center;
@@ -33,7 +33,11 @@
     border-left: 1px solid #3f3f3f;
     border-right: 1px solid #3f3f3f;
     padding: 10px 20px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Poppins, Helvetica, sans-serif;
+}
+
+.post:hover {
+    background-color: rgb(35, 35, 35);
 }
 
 .post a {
@@ -48,7 +52,8 @@
 .post-header {
     display: flex;
     alignItems: center;
-    gap: 12px
+    gap: 12px;
+    margin-bottom: 5px;
 }
 
 .post-header img {
@@ -115,6 +120,7 @@
 
 .buttons svg {
     font-size: 20px;
+    cursor: pointer;
 }
 
 .likeCount {

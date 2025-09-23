@@ -15,7 +15,9 @@ router.get("/:postId", async (req, res) => {
 router.post("/",validateToken, async (req, res) => {
     const comment = req.body;
     const username = req.user.username;
+    const id = req.user.id;
     comment.username = username;
+    comment.UserId = id;
     const createdComment = await Comment.create(comment);
     res.json(createdComment);
 })

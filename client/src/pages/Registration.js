@@ -2,10 +2,11 @@ import React from "react";
 import { Form, Field, Formik, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import axios from "axios";
-
+import { useNavigate } from "react-router-dom";
 
 
 function Registration() {
+    const navigate = useNavigate();
     // Initial form values
     const initialValues = {
         username: "",
@@ -21,8 +22,7 @@ function Registration() {
     // Form submission handler
     const handleSubmit = (values) => {
         axios.post("http://localhost:3001/auth", values).then(() => {
-            // Registration successful
-            // You can add navigation or feedback here
+            navigate("/Login");
         });
     };
 
