@@ -2,7 +2,6 @@
 node_modules/
 
 # Build output
-client/build/
 server/build/
 
 # Logs
@@ -27,6 +26,7 @@ yarn-error.log*
 coverage/
 
 # React
+client/node_modules/
 client/.env.local
 client/.env.development.local
 client/.env.test.local

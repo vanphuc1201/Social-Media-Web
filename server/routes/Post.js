@@ -1,11 +1,16 @@
 const express = require("express");
 const router = express.Router();
-const { Post, Like } = require("../models");
+const { Post, Like, Comment } = require("../models");
 const { where } = require("sequelize");
 const { validateToken } = require("../middlewares/AuthMiddlewares");
 
 router.get("/", validateToken, async (req, res) => {
-    const listOfPosts = await Post.findAll({ include: [Like] });
+    const listOfPosts = await Post.findAll({
+        include: [
+            { model: Like },     // include likes
+            { model: Comment }   // include comments
+        ]
+    });
     const likedPosts = await Like.findAll({
         where: {
             UserId: req.user.id
@@ -42,14 +47,14 @@ router.post("/", validateToken, async (req, res) => {
 });
 
 router.put("/title", validateToken, async (req, res) => {
-    const {title, id} = req.body;
-    await Post.update({title: title}, {where: {id : id}})
+    const { title, id } = req.body;
+    await Post.update({ title: title }, { where: { id: id } })
     res.json(title);
 })
 
 router.put("/body", validateToken, async (req, res) => {
-    const {postText, id} = req.body;
-    await Post.update({postText: postText}, {where: {id : id}})
+    const { postText, id } = req.body;
+    await Post.update({ postText: postText }, { where: { id: id } })
     res.json(postText);
 })
 
